@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-30",
+  "brand": "TIM",
+  "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing"
+ },
+ {
   "date": "2026-11-27",
   "brand": "Agenzia delle Entrate",
   "domain": "https://www.agenziaentrate.gov.it/portale/area-tematica-phishing",
