@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-01",
+  "brand": "Agenzia delle Entrate",
+  "domain": "https://www.agenziaentrate.gov.it/portale/area-tematica-phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.agenziaentrate.gov.it/portale/area-tematica-phishing"
+ },
+ {
+  "date": "2026-12-01",
+  "brand": "Agenzia delle Entrate",
+  "domain": "https://www.agenziaentrate.gov.it/portale/focus-sul-phishing/segnalazioni-e-approfondimenti",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.agenziaentrate.gov.it/portale/focus-sul-phishing/segnalazioni-e-approfondimenti"
+ },
+ {
+  "date": "2026-12-01",
+  "brand": "Poste Italiane",
+  "domain": "https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe"
+ },
+ {
+  "date": "2026-12-01",
+  "brand": "Enel",
+  "domain": "https://enel.it/en/supporto/truffe",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://enel.it/en/supporto/truffe"
+ },
+ {
   "date": "2026-11-30",
   "brand": "TIM",
   "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
