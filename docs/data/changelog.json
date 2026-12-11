@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-11",
+  "brand": "TIM",
+  "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing"
+ },
+ {
   "date": "2026-12-10",
   "brand": "Enel",
   "domain": "https://enel.it/en/supporto/truffe",
