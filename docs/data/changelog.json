@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-16",
+  "brand": "TIM",
+  "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing"
+ },
+ {
   "date": "2026-12-14",
   "brand": "Intesa Sanpaolo",
   "domain": "https://www.intesasanpaolo.com/it/common/landing/anti-phishing/truffa-via-email.html",
