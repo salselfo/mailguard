@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-22",
+  "brand": "INPS",
+  "domain": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/truffe-online--il-phishing.html",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/truffe-online--il-phishing.html"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "INPS",
+  "domain": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "Agenzia delle Entrate",
+  "domain": "https://www.agenziaentrate.gov.it/portale/area-tematica-phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.agenziaentrate.gov.it/portale/area-tematica-phishing"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "Agenzia delle Entrate",
+  "domain": "https://www.agenziaentrate.gov.it/portale/focus-sul-phishing/segnalazioni-e-approfondimenti",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.agenziaentrate.gov.it/portale/focus-sul-phishing/segnalazioni-e-approfondimenti"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "TIM",
+  "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing"
+ },
+ {
   "date": "2026-12-19",
   "brand": "Enel",
   "domain": "https://enel.it/en/supporto/truffe",
