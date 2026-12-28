@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-28",
+  "brand": "INPS",
+  "domain": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html"
+ },
+ {
+  "date": "2026-12-28",
+  "brand": "TIM",
+  "domain": "https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.tim.it/assistenza/assistenza-tecnica/mail/sicurezza/phishing"
+ },
+ {
   "date": "2026-12-25",
   "brand": "Intesa Sanpaolo",
   "domain": "https://www.intesasanpaolo.com/it/common/landing/anti-phishing/truffa-via-email.html",

@@ -1,8 +1,8 @@
 {
  "feeds": {
-  "openphish": 240,
+  "openphish": 180,
   "phishing-database": "non raggiungibile (dati precedenti: 15372)"
  },
- "updated": "2026-12-27T11:49:00+00:00",
- "new_changes": 0
+ "updated": "2026-12-28T14:20:41+00:00",
+ "new_changes": 2
 }
