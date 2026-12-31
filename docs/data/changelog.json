@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-31",
+  "brand": "BPER Banca",
+  "domain": "https://www.bper.it/privati/servizi-digitali/sicurezza-online",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://www.bper.it/privati/servizi-digitali/sicurezza-online"
+ },
+ {
+  "date": "2026-12-31",
+  "brand": "Enel",
+  "domain": "https://enel.it/en/supporto/truffe",
+  "type": "page",
+  "detail": "pagina di avviso aggiornata: https://enel.it/en/supporto/truffe"
+ },
+ {
   "date": "2026-12-29",
   "brand": "INPS",
   "domain": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/truffe-online--il-phishing.html",
